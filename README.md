@@ -1,61 +1,38 @@
 <div align="center">
-  <h1 align="center">Deep_Reinforcement_Learning</h1>
+  <h1>Deep Reinforcement Learning</h1>
+  <p><strong>Reinforcement learning notebooks for classic control and game environments.</strong></p>
   <p align="center">
-    <strong>Implementations of Deep Reinforcement Learning algorithms.</strong>
-  </p>
-  <p align="center">
-    <img src="https://img.shields.io/github/license/CoderFatherBB/Deep_Reinforcement_Learning?style=flat-square&color=007ec6" alt="License">
-    <img src="https://img.shields.io/github/repo-size/CoderFatherBB/Deep_Reinforcement_Learning?style=flat-square&color=007ec6" alt="Repo Size">
-    <img src="https://img.shields.io/github/last-commit/CoderFatherBB/Deep_Reinforcement_Learning?style=flat-square&color=007ec6" alt="Last Commit">
-  </p>
+  <img src="https://img.shields.io/github/repo-size/CoderFatherBB/Deep_Reinforcement_Learning?style=flat-square&color=007ec6" alt="Repo Size">
+  <img src="https://img.shields.io/github/last-commit/CoderFatherBB/Deep_Reinforcement_Learning?style=flat-square&color=007ec6" alt="Last Commit">
+</p>
 </div>
 
----
+## About
 
-## 📖 Overview
+This repository stores deep reinforcement learning experiments built around well-known environments. The notebooks are organized by task so each environment can be studied independently.
 
-Welcome to the **Deep_Reinforcement_Learning** repository. Implementations of Deep Reinforcement Learning algorithms.
+## Repository Map
+
+- `Pole_Balancing/`: CartPole-style deep reinforcement learning notebook.
+- `Lunar_Landing/`: Stable Baselines tutorial for lunar landing.
+- `Mario/`: Mario tutorial notebook.
 
 
+## Getting Started
 
----
+Clone the repository:
 
-## 🚀 Getting Started
+```bash
+git clone https://github.com/CoderFatherBB/Deep_Reinforcement_Learning.git
+cd Deep_Reinforcement_Learning
+```
 
-### Prerequisites
+Open the folder or notebook you want to explore. Most directories are self-contained, so start from the local `README.md`, source file, notebook, or project folder for that topic.
 
-Make sure you have the necessary environment setup to run or build the project. Depending on the repository's technology stack, you may need:
-- Standard language compilers/interpreters (e.g., Python, C++, Java).
-- Required frameworks and libraries as per the codebase.
 
-### Installation & Usage
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/CoderFatherBB/Deep_Reinforcement_Learning.git
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd Deep_Reinforcement_Learning
-   ```
-3. Run or execute the relevant files as per the language standards.
-
----
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/CoderFatherBB/Deep_Reinforcement_Learning/issues).
-
----
-
-## 👤 Author
+## Author
 
 **Bhavin Baldota**
 
 - LinkedIn: [Bhavin Baldota](https://www.linkedin.com/in/bhavin-baldota-103553234/)
 - GitHub: [@CoderFatherBB](https://github.com/CoderFatherBB)
-
----
-<div align="center">
-  <sub>Made with ❤️ by Bhavin Baldota</sub>
-</div>
