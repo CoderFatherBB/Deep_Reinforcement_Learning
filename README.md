@@ -1,38 +1,28 @@
-<div align="center">
-  <h1>Deep Reinforcement Learning</h1>
-  <p><strong>Reinforcement learning notebooks for classic control and game environments.</strong></p>
-  <p align="center">
-  <img src="https://img.shields.io/github/repo-size/CoderFatherBB/Deep_Reinforcement_Learning?style=flat-square&color=007ec6" alt="Repo Size">
-  <img src="https://img.shields.io/github/last-commit/CoderFatherBB/Deep_Reinforcement_Learning?style=flat-square&color=007ec6" alt="Last Commit">
-</p>
-</div>
+# Deep Reinforcement Learning
 
-## About
+Three notebook experiments in training agents, plus a small runnable CartPole baseline. Start with the baseline to see how actions, observations, rewards, and episode boundaries fit together before opening the older training notebooks.
 
-This repository stores deep reinforcement learning experiments built around well-known environments. The notebooks are organized by task so each environment can be studied independently.
+## Run the CartPole baseline
 
-## Repository Map
+From the repository root, using Python 3.13:
 
-- `Pole_Balancing/`: CartPole-style deep reinforcement learning notebook.
-- `Lunar_Landing/`: Stable Baselines tutorial for lunar landing.
-- `Mario/`: Mario tutorial notebook.
-
-
-## Getting Started
-
-Clone the repository:
-
-```bash
-git clone https://github.com/CoderFatherBB/Deep_Reinforcement_Learning.git
-cd Deep_Reinforcement_Learning
+```sh
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-demo.txt
+python examples/cartpole_baseline.py --episodes 10 --seed 42
 ```
 
-Open the folder or notebook you want to explore. Most directories are self-contained, so start from the local `README.md`, source file, notebook, or project folder for that topic.
+The command prints each policy's mean, minimum, and maximum episode return. It compares uniformly sampled actions with a hand-coded policy that uses pole angle and angular velocity. Both are evaluated on the same seeded initial states. This is a headless [Gymnasium CartPole-v1](https://gymnasium.farama.org/v1.2.3/environments/classic_control/cart_pole/) demo, not a training run or a benchmark of the archived DQN notebook. It needs no GPU, model files, dataset, or network access after setup.
 
+## Archived training notebooks
 
-## Author
+| Environment | Notebook | What it explores | Original stack |
+| --- | --- | --- | --- |
+| CartPole | [Pole balancing](Pole_Balancing/Deep_Reinforcement_Learning.ipynb) | DQN training, episode evaluation, and weight reload | OpenAI Gym, TensorFlow/Keras, Keras-RL2 |
+| LunarLander | [Lunar landing](Lunar_Landing/Stable_Baselines_Tutorial.ipynb) | ACER training and model evaluation | OpenAI Gym/Box2D, original Stable Baselines, TensorFlow 1.x |
+| Super Mario Bros. | [Mario tutorial](Mario/Mario_Tutorial.ipynb) | Grayscale frame stacking, PPO, and periodic checkpoints | OpenAI Gym, NES-Py, PyTorch, Stable-Baselines3 |
 
-**Bhavin Baldota**
+The notebooks preserve the original exercises. Their dependencies are not interchangeable with the modern demo or with one another. Browse them on GitHub before running anything, and use a separate, isolated environment for each if you want to recreate its original stack. The historical training runs were not re-executed for this update. The scripts assume locally created checkpoints where applicable; no trained weights are supplied. The Mario notebook records a CUDA-specific setup, so its install cells should not be copied as a general setup command.
 
-- LinkedIn: [Bhavin Baldota](https://www.linkedin.com/in/bhavin-baldota-103553234/)
-- GitHub: [@CoderFatherBB](https://github.com/CoderFatherBB)
+Maintained by [Bhavin Baldota](https://github.com/CoderFatherBB).

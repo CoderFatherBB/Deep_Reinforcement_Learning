@@ -1,22 +1,5 @@
-# Pole Balancing
+# Pole balancing
 
-Part of [`Deep_Reinforcement_Learning`](https://github.com/CoderFatherBB/Deep_Reinforcement_Learning) at `Pole_Balancing`.
+[Deep_Reinforcement_Learning.ipynb](Deep_Reinforcement_Learning.ipynb) is the archived CartPole-v0 exercise. It starts with random actions, builds a small Keras Q-network, then trains a DQN with replay memory and shows saving and reloading its weights.
 
-## About
-
-`Pole Balancing` contains notebook-based experiments and supporting files for this part of `Deep_Reinforcement_Learning`.
-
-## Contents
-
-- `Deep_Reinforcement_Learning.ipynb`: Jupyter notebook.
-
-## Use
-
-Open the notebooks in Jupyter, VS Code, or Google Colab and run the cells in order after installing the required Python packages.
-
-## Author
-
-**Bhavin Baldota**
-
-- LinkedIn: [Bhavin Baldota](https://www.linkedin.com/in/bhavin-baldota-103553234/)
-- GitHub: [@CoderFatherBB](https://github.com/CoderFatherBB)
+The notebook expects legacy OpenAI Gym and TensorFlow/Keras-RL2 dependencies. Its installation and environment calls are not a current compatibility recipe. For a short headless example on modern Gymnasium, use the [CartPole baseline](../README.md#run-the-cartpole-baseline).

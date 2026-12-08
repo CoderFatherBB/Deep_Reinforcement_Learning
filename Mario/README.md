@@ -1,22 +1,5 @@
 # Mario
 
-Part of [`Deep_Reinforcement_Learning`](https://github.com/CoderFatherBB/Deep_Reinforcement_Learning) at `Mario`.
+[Mario_Tutorial.ipynb](Mario_Tutorial.ipynb) connects the NES-Py environment to PPO through Stable-Baselines3. It restricts the action set, converts observations to grayscale, stacks frames, and saves periodic checkpoints before showing a reload example.
 
-## About
-
-`Mario` contains notebook-based experiments and supporting files for this part of `Deep_Reinforcement_Learning`.
-
-## Contents
-
-- `Mario_Tutorial.ipynb`: Jupyter notebook.
-
-## Use
-
-Open the notebooks in Jupyter, VS Code, or Google Colab and run the cells in order after installing the required Python packages.
-
-## Author
-
-**Bhavin Baldota**
-
-- LinkedIn: [Bhavin Baldota](https://www.linkedin.com/in/bhavin-baldota-103553234/)
-- GitHub: [@CoderFatherBB](https://github.com/CoderFatherBB)
+This archived notebook records older Gym APIs and a CUDA-specific PyTorch installation. Its training and reload cells assume a compatible environment and a generated checkpoint. It is separate from the [headless CartPole example](../README.md#run-the-cartpole-baseline).

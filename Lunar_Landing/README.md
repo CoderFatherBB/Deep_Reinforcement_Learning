@@ -1,22 +1,5 @@
-# Lunar Landing
+# Lunar landing
 
-Part of [`Deep_Reinforcement_Learning`](https://github.com/CoderFatherBB/Deep_Reinforcement_Learning) at `Lunar_Landing`.
+[Stable_Baselines_Tutorial.ipynb](Stable_Baselines_Tutorial.ipynb) uses the original Stable Baselines ACER implementation to train on LunarLander-v2, evaluate episodes, and save or reload a model.
 
-## About
-
-`Lunar Landing` contains notebook-based experiments and supporting files for this part of `Deep_Reinforcement_Learning`.
-
-## Contents
-
-- `Stable_Baselines_Tutorial.ipynb`: Jupyter notebook.
-
-## Use
-
-Open the notebooks in Jupyter, VS Code, or Google Colab and run the cells in order after installing the required Python packages.
-
-## Author
-
-**Bhavin Baldota**
-
-- LinkedIn: [Bhavin Baldota](https://www.linkedin.com/in/bhavin-baldota-103553234/)
-- GitHub: [@CoderFatherBB](https://github.com/CoderFatherBB)
+This is a historical TensorFlow 1.x and OpenAI Gym/Box2D notebook. It is not written for Stable-Baselines3, and the model referenced by its reload cell is an output of the original workflow, not a file included in this repository.
